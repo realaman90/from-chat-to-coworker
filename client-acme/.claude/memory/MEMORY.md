@@ -1,0 +1,4 @@
+- [Karen Lee, Chief Compliance Officer](user_karen.md) — every external draft routes through her; respond within 24h SLA
+- [Compliance always wins](feedback_compliance_first.md) — when in doubt, escalate, never guess
+- [Q3 2026 — anniversary year](project_anniversary.md) — ACME turns 28; commemorative materials in Q3
+- [Salesforce is the source of truth](reference_salesforce.md) — never duplicate prospect/client data elsewhere

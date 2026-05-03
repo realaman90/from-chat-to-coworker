@@ -1,0 +1,38 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Claude harness runtime
+**/.claude/activity.log
+.claude/.local-state/
+.claude/cache/
+
+# Sensitive per-deal / per-client folders
+**/accounts/*
+!**/accounts/.gitkeep
+**/prospect-prep/*
+!**/prospect-prep/.gitkeep
+
+# Brand assets binaries
+**/assets/raw/
+**/assets/source/
+*.psd
+*.ai
+*.sketch
+
+# Local memory entries marked private (override per-file with !)
+**/.claude/memory/*.private.md
+
+# Drafts pending compliance (ACME)
+client-acme/**/drafts/
+
+# Build / temp
+*.tmp
+*.bak
+node_modules/
+.env
+.env.*
+!.env.example

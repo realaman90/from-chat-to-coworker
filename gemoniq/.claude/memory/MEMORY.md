@@ -1,0 +1,6 @@
+- [Founder profile](user_founder.md) — solo founder, ships fast, allergic to corporate-speak
+- [Terse responses](feedback_terse.md) — no trailing summaries, the diff is enough
+- [Brand voice exceptions](feedback_voice_exceptions.md) — when the do-not-list is overrideable
+- [Q2 launch — Creative Diversity public beta](project_q2_launch.md) — public beta on 2026-05-15
+- [Editorial calendar lives in Notion](reference_editorial_calendar.md) — Notion DB id and access pattern
+- [Slack channel map](reference_slack_channels.md) — which channel is for what

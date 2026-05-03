@@ -1,0 +1,31 @@
+# {{COMPANY_NAME}} — company context
+
+You are working inside the {{COMPANY_NAME}} workspace. This file gives you the company-wide context. Department subfolders override anything here.
+
+## What {{COMPANY_NAME}} is
+{{ONE_LINE_DESCRIPTION}}
+
+## How we work
+- {{PRINCIPLE_1}}
+- {{PRINCIPLE_2}}
+- Brand voice everywhere: {{VOICE_THREE_WORDS}}. {{VOICE_NEGATIVE_RULE}}
+
+## Folder map
+{{FOLDER_MAP}}
+
+When the user `cd`s into a department, that folder's `CLAUDE.md` takes over. Treat it as authoritative for that scope.
+
+## Shared resources
+- Skills live in `.claude/skills/`. Read the SKILL.md before invoking.
+- Memory lives in `.claude/memory/`. Update it when you learn something durable about the user, the project, or how we collaborate.
+- MCP servers ({{MCP_LIST}}) are configured at the user level — they work in any subfolder.
+
+## Defaults
+- Date format: ISO ({{TODAY_ISO}}).
+- Currency: {{CURRENCY}}.
+- Tone for external copy: see brand voice in each department.
+
+## What NOT to do
+- Don't run destructive shell commands without confirming.
+- Don't post to {{EXTERNAL_CHANNELS}} as a side effect of "research" — only when explicitly asked.
+- Don't invent stats. If you don't have a number, say "I don't know" or look it up.
